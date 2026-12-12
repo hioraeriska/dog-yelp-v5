@@ -1,7 +1,8 @@
 # Dog Yelp v5
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--azazex--your--dog--s--one--line--yelp--review--of--living--592dbbde-blue)](https://make.fun/competitions/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
-[![repo](https://img.shields.io/badge/repo-dog--yelp--v5-black)](https://github.com/hioraeriska/dog-yelp-v5)
+[![make.fun · u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+[![rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/hioraeriska/dog-yelp-v5/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+[![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/hioraeriska/dog-yelp-v5/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 
 A one-line Yelp review of living with Dave, written by his dog.
 
