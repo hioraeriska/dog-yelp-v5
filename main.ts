@@ -8,8 +8,9 @@ import { join } from "node:path";
 const review =
   "★★☆☆☆ Dave grinds a squirrel at 6:17 every morning and calls it coffee. I bark until it stops screaming, then he drinks it. I am the only security here.";
 
-if ([...review].length > 199) {
-  throw new Error("review exceeds 199 characters");
+const chars = [...review].length;
+if (chars < 1 || chars > 199) {
+  throw new Error(`review must be 1-199 characters, got ${chars}`);
 }
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
